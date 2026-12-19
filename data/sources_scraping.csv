@@ -1,0 +1,4 @@
+Name,URL,Type,Date accessed,Fields used
+Books to Scrape,https://books.toscrape.com/,"Web scraping (HTML, 50 paginated pages)",2026-12-19,"title, price_gbp, rating, in_stock, product_url (stored as price reference; not merged)"
+Scrape This Site - Countries,https://www.scrapethissite.com/pages/simple/,Web scraping (HTML table of countries),2026-12-19,"country, capital, population, area_km2 -> Population, Area_km2, PopDensity_per_km2 merged on Country"
+eBay UK (proposal target),https://www.ebay.co.uk/,robots.txt checked only - NOT scraped,2026-12-19,none (decision documented in 3.2)
