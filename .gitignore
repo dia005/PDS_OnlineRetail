@@ -2,3 +2,6 @@
 __pycache__/
 .ipynb_checkpoints/
 data/retail_raw.csv
+data/online_retail_enriched_scraping.csv.gz
+__pycache__/
+Contribution_Statement_*.pdf
